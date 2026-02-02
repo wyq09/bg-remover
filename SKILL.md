@@ -1,11 +1,50 @@
 ---
-name: background-remover
+name: bg-remover
 description: 智能图片背景移除工具。当用户请求「去除图片背景」「抠图」「移除背景」「生成透明背景图片」或类似需求时使用。支持上传图片后自动识别主体并去除背景，生成带透明通道的PNG图片。
 author: wuyiqun
 license: MIT
 ---
 
 # 图片背景移除 Skill
+
+## 环境要求与自动修复
+
+### 环境要求
+
+- Python 3.8 或更高版本
+- pip（Python 包管理器）
+- rembg 库
+
+### 一键自动修复环境
+
+**重要：首次使用前，请先运行环境修复脚本！**
+
+**macOS / Linux:**
+```bash
+cd ~/.claude/skills/bg-remover
+./install.sh
+```
+
+**Windows (PowerShell):**
+```powershell
+cd ~/.claude/skills/bg-remover
+.\install.ps1
+```
+
+脚本会自动：
+1. 检查 Python 版本（需 3.8+）
+2. 检查并安装 pip
+3. 检查并安装 rembg 库
+4. 测试 rembg 功能是否正常
+
+### 自动环境检查
+
+当用户使用此 skill 时，如果检测到环境不符合要求，系统会自动运行修复脚本。
+
+**环境检查清单：**
+- [ ] Python 3.8+ 已安装
+- [ ] pip 可用
+- [ ] rembg 库已安装并可正常导入
 
 ## 使用场景
 
