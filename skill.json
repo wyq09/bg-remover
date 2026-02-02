@@ -1,0 +1,23 @@
+{
+  "name": "bg-remover",
+  "description": "智能图片背景移除工具。支持上传图片后自动去除背景，生成透明背景的PNG图片。适用于证件照、产品图、头像等各种场景。",
+  "version": "1.0.0",
+  "author": "wuyiqun",
+  "license": "MIT",
+  "homepage": "https://github.com/wyq09/bg-remover",
+  "capabilities": [
+    "remove_background",
+    "transparent_output",
+    "batch_processing",
+    "edge_refinement"
+  ],
+  "tags": [
+    "image",
+    "background",
+    "remove",
+    "抠图",
+    "去背景",
+    "transparent",
+    "png"
+  ]
+}
